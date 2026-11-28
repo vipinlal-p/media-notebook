@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#120608"/><stop offset="0.55" stop-color="#5b1020"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#ff4d5e" stop-opacity="0.8"/><stop offset="1" stop-color="#ff4d5e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141414" stop-opacity="0.9"/><stop offset="0.65" stop-color="#141414" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <circle cx="1210" cy="400" r="260" fill="none" stroke="#ff4d5e" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="1310" cy="650" r="140" fill="#ff4d5e" fill-opacity="0.14"/>
+  <path d="M0 720 Q380 560 760 690 T1600 620 V900 H0 Z" fill="#000000" fill-opacity="0.5"/>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <text x="90" y="380" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="800" fill="#ffffff" letter-spacing="-3">ECHO VALLEY</text>
+  <text x="94" y="435" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#ff4d5e" letter-spacing="9">NOW STREAMING</text>
+</svg>
